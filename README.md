@@ -1,6 +1,6 @@
 # Olá, eu sou o Kevin! 👋
 
-### Desenvolvedor Back-end em formação | Apaixonado por Java ☕
+### Desenvolvedor Back-end em formação | Interessado por Java ☕
 
 Sou um programador focado no desenvolvimento **Back-end**, atualmente a dedicar-me profundamente ao ecossistema **Java**. O meu objetivo é construir APIs robustas, escaláveis e escrever código limpo e bem estruturado. 
 
