@@ -1,44 +1,43 @@
-# Olá, eu sou o Kevin! 👋
+# Hi, I'm Kevin! 👋
 
-### Desenvolvedor Back-end em formação | Interessado por Java ☕
+### Back-end Developer in training | Interested in Java ☕
 
-Sou um programador focado no desenvolvimento **Back-end**, atualmente a dedicar-me profundamente ao ecossistema **Java**. O meu objetivo é construir APIs robustas, escaláveis e escrever código limpo e bem estruturado. 
+I'm a programmer focused on back-end development, currently deeply dedicated to the **Java** ecosystem. My goal is to build robust, scalable APIs and write clean, well-structured code.
 
-Embora o meu foco principal seja o servidor (Back-end), também possuo conhecimentos prévios em Front-end, o que me permite ter uma visão mais abrangente do ciclo de desenvolvimento de software.
+Although my main focus is the server (back-end), I also have advanced knowledge in front-end, which allows me to have a more comprehensive view of the software development cycle.
+---
+
+### 🚀 About me
+
+- 💻 Currently focusing my studies and projects on **Java** and **Object-Oriented Programming**.
+- 🌱Exploring and learning ecosystem frameworks, such as **Spring Boot**.
+- ⚛️ I have previous experience developing interfaces using **React**.
+- 📚 Always looking to solve complex problems and learn best practices in software architecture.
 
 ---
 
-### 🚀 Sobre mim
+### 🛠️ Technologies and Tools
 
-- 💻 Atualmente a focar os meus estudos e projetos em **Java** e **Programação Orientada a Objetos**.
-- 🌱 A explorar e a aprender frameworks do ecossistema, como o **Spring Boot**.
-- ⚛️ Tenho experiência prévia com desenvolvimento de interfaces utilizando **React**.
-- 📚 Sempre à procura de resolver problemas complexos e de aprender as melhores práticas de arquitetura de software.
+Here are the technologies I work with or am currently studying:
 
----
-
-### 🛠️ Tecnologias e Ferramentas
-
-Aqui estão as tecnologias com as quais trabalho ou que estou a estudar atualmente:
-
-**Back-end & Linguagens:**
+**Back-end and Languages:**
 <br>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
 <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="Spring Boot" />
 
-**Front-end (Conhecimentos Prévios):**
+**Front-end (Prior Knowledge):**
 <br>
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
 
-**Ferramentas & Versionamento:**
+**Tools and Version Control:**
 <br>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 
 ---
 
-### 📊 Estatísticas do GitHub
+### 📊  GitHub Statistics
 
 <div align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Kevinalc1&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
@@ -47,9 +46,9 @@ Aqui estão as tecnologias com as quais trabalho ou que estou a estudar atualmen
 
 ---
 
-### 📫 Como contactar-me
+### 📫How to contact me
 
-Estou sempre aberto a novas ligações, troca de ideias ou oportunidades!
+I'm always open to new connections, exchanging ideas, or opportunities!
 
 - <a href="mailto:kevinalc@outlook.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 - <a href="www.linkedin.com/in/kevin-alcantara-75a0bb317"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
